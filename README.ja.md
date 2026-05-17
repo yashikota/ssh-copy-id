@@ -10,7 +10,7 @@
 
 ## インストール
 
-```powershell
+```sh
 go install github.com/yashikota/ssh-copy-id@latest
 ```
 
@@ -36,7 +36,7 @@ ssh-copy-id [-h|-?|-f|-n|-s|-x] [-i [identity_file]] [-t target_path] [-F ssh_co
 
 ## 例
 
-```powershell
+```sh
 ssh-copy-id user@example.com
 ssh-copy-id -i $HOME\.ssh\id_ed25519.pub user@example.com
 ssh-copy-id -p 2222 -o StrictHostKeyChecking=accept-new user@example.com
